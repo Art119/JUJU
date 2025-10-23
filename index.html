@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Juju</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="background-music" loop>
+        <source src="musica-suave.mp3" type="audio/mp3">
+        Seu navegador não suporta áudio.
+    </audio>
+
+    <div class="container">
+        <button id="start-button">SÓ CLIQUE SE VOCÊ FOR A JUJU 💖</button>
+
+        <!-- Carrossel -->
+        <div class="carousel-wrapper hidden" id="carousel">
+            <div class="carousel-track">
+                <img src="image1.jpg" alt="Imagem 1">
+                <img src="image2.jpg" alt="Imagem 2">
+                <img src="image3.jpg" alt="Imagem 3">
+                <img src="image4.jpg" alt="Imagem 4">
+            </div>
+        </div>
+
+        <!-- Texto romântico (logo abaixo do carrossel) -->
+        <div id="romantic-text" class="hidden"></div>
+    </div>
+
+    <!-- Formulário de amor -->
+    <div id="love-form" class="hidden">
+        <p class="form-question">Você gosta de me?</p>
+        <div class="form-buttons">
+            <button id="yes-button">💖 Sim</button>
+            <button id="no-button">😢 Não</button>
+        </div>
+    </div>
+
+    <!-- Resposta: SIM (mensagens + imagens românticas) -->
+    <div id="love-response" class="hidden"
+         data-img1="amor1.jpg"
+         data-img2="amor2.jpg"
+         data-img3="amor3.jpg"
+         data-img4="amor4.jpg"
+         data-img5="amor5.jpg">
+    </div>
+
+    <!-- Resposta: NÃO (gato triste e mensagens) -->
+    <div id="sad-cat" class="hidden"
+         data-img1="amor1.jpg"
+         data-img2="amor2.jpg"
+         data-img3="amor3.jpg"
+         data-img4="amor4.jpg"
+         data-img5="amor5.jpg">
+    </div>
+
+    <div id="hearts"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
